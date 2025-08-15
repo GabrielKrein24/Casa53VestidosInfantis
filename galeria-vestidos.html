@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Vestidos - Casa53 Vestidos Infantis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9fafb;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 1rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo i {
+            color: #ec4899;
+            font-size: 2rem;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            color: #333;
+            font-weight: 700;
+        }
+
+        .back-btn {
+            background: #ec4899;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .back-btn:hover {
+            background: #db2777;
+            transform: translateY(-2px);
+        }
+
+        /* Main Content */
+        .gallery-section {
+            padding: 2rem 0 4rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            font-size: 1.25rem;
+            color: #666;
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            gap: 24px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            aspect-ratio: 3/4;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: white;
+            padding: 1.5rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .gallery-overlay p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-crown"></i>
+                    <h1>Casa53 Vestidos Infantis</h1>
+                </div>
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                    Voltar ao Site
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galeria Completa</h2>
+                <p>Explore toda nossa coleção de vestidos especiais</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/vestido1.png" alt="Vestido Princesa Branco" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Vestido Princesa Branco</h3>
+                        <p>Vestido de festa com tule e bordados delicados</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido2.jpg" alt="Vestido Floral Dama" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Vestido Floral Dama</h3>
+                        <p>Vestido floral elegante para daminhas de honra</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido3.jpg" alt="Vestido Rosa Festa" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Vestido Rosa Festa</h3>
+                        <p>Vestido rosa com saia rodada e detalhes em renda</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido4.jpg" alt="Vestido Batizado Branco" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Vestido Batizado Branco</h3>
+                        <p>Vestido tradicional para batizado com bordados artesanais</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido5.jpg" alt="Vestido Batizado Clássico" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Vestido Batizado Clássico</h3>
+                        <p>Vestido clássico para batizado com tecido trabalhado</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido6.jpg" alt="Vestido Renda Renascença" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Vestido Renda Renascença</h3>
+                        <p>Vestido branco com renda renascença, uma peça única</p>
+                    </div>
+                </div>
+
+                <!-- Você pode adicionar mais vestidos aqui -->
+                <div class="gallery-item">
+                    <img src="images/vestido1.png" alt="Modelo Especial 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Modelo Especial</h3>
+                        <p>Criação exclusiva para ocasiões especiais</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido2.jpg" alt="Modelo Especial 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Modelo Exclusivo</h3>
+                        <p>Design único e personalizado</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/vestido3.jpg" alt="Modelo Especial 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Coleção Premium</h3>
+                        <p>Acabamento refinado e materiais nobres</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Opcional: Script para navegação mais suave
+        document.addEventListener('DOMContentLoaded', function() {
+            // Adicionar efeito de fade-in para os itens da galeria
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+
+            galleryItems.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+</body>
+</html>
